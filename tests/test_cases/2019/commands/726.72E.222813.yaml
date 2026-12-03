@@ -1,0 +1,17 @@
+command_id: 726.72E.222813
+test_cases:
+- expected_values:
+    CONTINENTAL_TP_FL: 33.75
+  response: 72E0562281302A3
+- expected_values:
+    CONTINENTAL_TP_FL: 38.35
+  response: 72E0562281302FF
+- expected_values:
+    CONTINENTAL_TP_FL: 38.4
+  response: '72E056228130300'
+- expected_values:
+    CONTINENTAL_TP_FL: 41.25
+  response: |-
+    72E056228130339
+    72E100B5902CA94E701
+    72E210894E401080000

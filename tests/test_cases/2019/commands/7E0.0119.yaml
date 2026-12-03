@@ -1,0 +1,8 @@
+command_id: 7E0.0119
+test_cases:
+- expected_values:
+    O2S22: 0.26
+  response: 7E804411934FF
+- expected_values:
+    O2S22: 0.7
+  response: 7E80441198CFF

@@ -1,0 +1,19 @@
+command_id: 7E0.7E8.220393
+test_cases:
+- expected_values:
+    CONTINENTAL_AC_P: 28.13732
+  response: '7E8056203930061'
+- expected_values:
+    CONTINENTAL_AC_P: 73.96925
+  response: 7E80562039300FF
+- expected_values:
+    CONTINENTAL_AC_P: 74.5494
+  response: '7E8056203930101'
+- expected_values:
+    CONTINENTAL_AC_P: 96.88522
+  response: |-
+    7E805620393014E
+    7E8035902FF
+- expected_values:
+    CONTINENTAL_AC_P: 299.35791
+  response: '7E8056203930408'

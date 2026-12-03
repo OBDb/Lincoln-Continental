@@ -1,0 +1,19 @@
+command_id: 7E0.7E8.2203E8
+test_cases:
+- expected_values:
+    CONTINENTAL_OAR: 0.00897
+  response: 7E8056203E80093
+- expected_values:
+    CONTINENTAL_OAR: -1
+  response: 7E8056203E8C000
+- expected_values:
+    CONTINENTAL_OAR: -0.84851
+  response: |-
+    7E8056203E8C9B2
+    7E8035902FF
+- expected_values:
+    CONTINENTAL_OAR: -0.60968
+  response: 7E8056203E8D8FB
+- expected_values:
+    CONTINENTAL_OAR: -0.02209
+  response: 7E8056203E8FE96

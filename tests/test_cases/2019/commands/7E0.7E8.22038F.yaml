@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038F
+test_cases:
+- expected_values:
+    CONTINENTAL_ECT: 0.8125
+  response: 7E80562038F0034
+- expected_values:
+    CONTINENTAL_ECT: 48
+  response: 7E80562038F0C00
+- expected_values:
+    CONTINENTAL_ECT: 59.98438
+  response: 7E80562038F0EFF
+- expected_values:
+    CONTINENTAL_ECT: -2.625
+  response: 7E80562038FFF58

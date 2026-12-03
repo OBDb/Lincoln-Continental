@@ -1,0 +1,19 @@
+command_id: 7E0.7E8.22DD01|fc=1
+test_cases:
+- expected_values:
+    CONTINENTAL_ODO: 135615
+  response: |-
+    22DD01
+    7E80662DD010211BF
+- expected_values:
+    CONTINENTAL_ODO: 0
+  response: 7E80662DD01000000
+- expected_values:
+    CONTINENTAL_ODO: 129535
+  response: 7E80662DD0101F9FF
+- expected_values:
+    CONTINENTAL_ODO: 130816
+  response: 7E80662DD0101FF00
+- expected_values:
+    CONTINENTAL_ODO: 131072
+  response: 7E80662DD01020000

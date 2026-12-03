@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    CONTINENTAL_LPFP_DUTY: 18.17017
+  response: '7E8056203071742'
+- expected_values:
+    CONTINENTAL_LPFP_DUTY: 24.99695
+  response: 7E8056203071FFF
+- expected_values:
+    CONTINENTAL_LPFP_DUTY: 25
+  response: '7E8056203072000'
+- expected_values:
+    CONTINENTAL_LPFP_DUTY: 75
+  response: '7E8056203076000'
