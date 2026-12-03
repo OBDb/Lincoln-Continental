@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220338
+test_cases:
+- expected_values:
+    CONTINENTAL_ETC_TRIM_LEARNED: 0.01953
+  response: 7E805620338000A
+- expected_values:
+    CONTINENTAL_ETC_TRIM_LEARNED: 0.48438
+  response: 7E80562033800F8

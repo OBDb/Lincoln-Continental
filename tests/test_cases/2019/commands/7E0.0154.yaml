@@ -1,0 +1,8 @@
+command_id: 7E0.0154
+test_cases:
+- expected_values:
+    EVAP_VP_WIDE: -0.266
+  response: 7E8044154FEF6
+- expected_values:
+    EVAP_VP_WIDE: -0.12
+  response: 7E8044154FF88

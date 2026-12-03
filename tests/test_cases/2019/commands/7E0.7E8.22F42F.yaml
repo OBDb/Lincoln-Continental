@@ -1,0 +1,13 @@
+command_id: 7E0.7E8.22F42F
+test_cases:
+- expected_values:
+    CONTINENTAL_FLI_7E0: 45.09804
+  response: |-
+    22F42F
+    7E80462F42F73
+- expected_values:
+    CONTINENTAL_FLI_7E0: 0
+  response: 7E80462F42F00
+- expected_values:
+    CONTINENTAL_FLI_7E0: 97.64706
+  response: 7E80462F42FF9

@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Lincoln_Continental"
+
+generations:
+  - name: "Tenth Generation"
+    start_year: 2017
+    end_year: 2020
+    description: "Full-size sedan on Ford's CD4 platform, shared with the Fusion, MKZ and Nautilus. Engines were the 2.7 L and 3.0 L EcoBoost V6 and the naturally aspirated 3.7 L V6, all with a six-speed automatic."

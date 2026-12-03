@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038E
+test_cases:
+- expected_values:
+    CONTINENTAL_EVAP_V: 1.386
+  response: 7E80562038E056A
+- expected_values:
+    CONTINENTAL_EVAP_V: 1.791
+  response: 7E80562038E06FF
+- expected_values:
+    CONTINENTAL_EVAP_V: 2.817
+  response: 7E80562038E0B01
+- expected_values:
+    CONTINENTAL_EVAP_V: 3.078
+  response: 7E80562038E0C06

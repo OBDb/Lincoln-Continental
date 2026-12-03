@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221E1C
+test_cases:
+- expected_values:
+    CONTINENTAL_TOT_7E0: 56.3125
+  response: |-
+    221E1C
+    7E805621E1C0385
+- expected_values:
+    CONTINENTAL_TOT_7E0: 56.375
+  response: |-
+    221E1C
+    7E805621E1C0386
+- expected_values:
+    CONTINENTAL_TOT_7E0: 0
+  response: 7E805621E1C0000
+- expected_values:
+    CONTINENTAL_TOT_7E0: 43.5625
+  response: |-
+    7E805621E1C02B9
+    7E8035902FF
+- expected_values:
+    CONTINENTAL_TOT_7E0: 79.9375
+  response: 7E805621E1C04FF
+- expected_values:
+    CONTINENTAL_TOT_7E0: -11.1875
+  response: 7E805621E1CFF4D

@@ -1,0 +1,13 @@
+command_id: 7E0.7E8.221E23
+test_cases:
+- expected_values:
+    CONTINENTAL_GEAR_SHFT_7E0: PARK
+  response: |-
+    221E23
+    7E804621E2346
+- expected_values:
+    CONTINENTAL_GEAR_SHFT_7E0: MANUAL
+  response: 7E804621E230A
+- expected_values:
+    CONTINENTAL_GEAR_SHFT_7E0: PARK
+  response: 7E804621E2346

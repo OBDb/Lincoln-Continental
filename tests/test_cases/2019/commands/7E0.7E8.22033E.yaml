@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    CONTINENTAL_TIP_ABS: 13.79603
+  response: 7E80562033E30B5
+- expected_values:
+    CONTINENTAL_TIP_ABS: 13.8768
+  response: 7E80562033E30FE
+- expected_values:
+    CONTINENTAL_TIP_ABS: 15.29524
+  response: 7E80562033E3600
+- expected_values:
+    CONTINENTAL_TIP_ABS: 33.8998
+  response: 7E80562033E77AF

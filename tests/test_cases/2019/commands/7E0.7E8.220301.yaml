@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220301
+test_cases:
+- expected_values:
+    CONTINENTAL_MAP_V: 0.28613
+  response: '7E8056203010125'
+- expected_values:
+    CONTINENTAL_MAP_V: 0.49902
+  response: 7E80562030101FF
+- expected_values:
+    CONTINENTAL_MAP_V: 0.5
+  response: '7E8056203010200'
+- expected_values:
+    CONTINENTAL_MAP_V: 3.47656
+  response: 7E8056203010DE8

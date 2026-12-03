@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220317
+test_cases:
+- expected_values:
+    CONTINENTAL_VCT_EXH_DUTY: 0
+  response: '7E8056203170000'
+- expected_values:
+    CONTINENTAL_VCT_EXH_DUTY: 28.12195
+  response: 7E80562031723FF
+- expected_values:
+    CONTINENTAL_VCT_EXH_DUTY: 76.63879
+  response: '7E8056203176219'
